@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://33t2b28m6ro6"]
+
+[ext_resource type="Script" uid="uid://cebvdg5u72dlc" path="res://uzakci_spawn.gd" id="1"]
+
+[node name="UzakciSpawn" type="Marker3D" unique_id=1967626261]
+script = ExtResource("1")

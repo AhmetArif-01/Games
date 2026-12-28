@@ -1,0 +1,134 @@
+[gd_scene format=3 uid="uid://4ggmuhd0vlmc"]
+
+[ext_resource type="Script" uid="uid://biugc2mb41itd" path="res://mboss.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://bmf1bmey16d81" path="res://Modeller/düşman/ion_-_titanfall_2 (1).glb" id="2"]
+[ext_resource type="PackedScene" uid="uid://cfelun643n2e8" path="res://Modeller/MBOSS_weapon/neon_blade_-_sword.glb" id="3"]
+[ext_resource type="PackedScene" uid="uid://di7so7qm5ej58" path="res://Modeller/MBOSS_weapon/laser_gun_purple.glb" id="4"]
+[ext_resource type="AudioStream" uid="uid://cknndvpfrt5cu" path="res://Sesler/dragon-studio-sword-slice-393847.mp3" id="5"]
+[ext_resource type="AudioStream" uid="uid://dg7lconx5km8y" path="res://Sesler/151022__bubaproducer__laser-shot-silenced.wav" id="6"]
+[ext_resource type="AudioStream" uid="uid://bqbpwu78bd84h" path="res://Sesler/soundtracklegends-intro-trance-upbeat-469256.mp3" id="7"]
+[ext_resource type="Script" uid="uid://crofi3new468b" path="res://diyalog_arayuzu.gd" id="8"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_xhp0x"]
+height = 9.288818
+radius = 3.0888672
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k3p4e"]
+albedo_color = Color(1, 0, 0.8999996, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_u0hq6"]
+material = SubResource("StandardMaterial3D_k3p4e")
+top_radius = 0.2
+bottom_radius = 0.2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_f21yw"]
+bg_color = Color(0.69803923, 0, 0, 1)
+
+[node name="MBOSS" type="CharacterBody3D" unique_id=1129470767]
+script = ExtResource("1")
+hiz = 2.0
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1573155217]
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=343831428]
+path_desired_distance = 0.5
+path_max_distance = 0.01
+
+[node name="AtesTimer" type="Timer" parent="." unique_id=391128176]
+
+[node name="Sketchfab_Scene" parent="." unique_id=1945980066 instance=ExtResource("2")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0.10974705)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=316858703]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.623657, 0)
+shape = SubResource("CylinderShape3D_xhp0x")
+
+[node name="Kilic" parent="." unique_id=684206464 instance=ExtResource("3")]
+transform = Transform3D(-0.4, 6.039832e-08, 2.6400945e-15, 0, -1.7484556e-08, 0.4, 6.039832e-08, 0.4, 1.7484556e-08, 3.1377723, 7.5150976, -2.670146)
+
+[node name="Top" parent="." unique_id=936698563 instance=ExtResource("4")]
+transform = Transform3D(-2, 0, -3.019916e-07, 0, 2, 0, 3.019916e-07, 0, -2, -3.8177838, 5.512045, -1.5830572)
+
+[node name="LazerCikisi" type="Marker3D" parent="Top" unique_id=877587990]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -2.3841858e-07, 0, 1.3889055)
+
+[node name="LazerGorseli" type="MeshInstance3D" parent="Top/LazerCikisi" unique_id=1071687932]
+transform = Transform3D(1, 0, 0, 0, 2, 0, 0, 0, 1, -1.1920929e-07, 1.2844741, -2.3841858e-07)
+visible = false
+mesh = SubResource("CylinderMesh_u0hq6")
+
+[node name="BossHUD" type="CanvasLayer" parent="." unique_id=1079206612]
+
+[node name="BarKonteyner" type="Control" parent="BossHUD" unique_id=573842752]
+layout_mode = 3
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 40.0
+grow_horizontal = 2
+
+[node name="BossCanBari" type="ProgressBar" parent="BossHUD/BarKonteyner" unique_id=1470801589]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = -281.0
+offset_top = 24.0
+offset_right = 279.0
+offset_bottom = 64.0
+grow_horizontal = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_f21yw")
+
+[node name="BossIsmi" type="Label" parent="BossHUD/BarKonteyner" unique_id=888396976]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 23.0
+grow_horizontal = 2
+text = "MBOSS"
+
+[node name="KilicSesi" type="AudioStreamPlayer3D" parent="." unique_id=863894640]
+stream = ExtResource("5")
+
+[node name="SilahSesi" type="AudioStreamPlayer3D" parent="." unique_id=1231388552]
+stream = ExtResource("6")
+
+[node name="BossMuzigi" type="AudioStreamPlayer" parent="." unique_id=1089410548]
+stream = ExtResource("7")
+volume_db = -20.0
+autoplay = true
+
+[node name="KilicTimer" type="Timer" parent="." unique_id=949758880]
+
+[node name="DiyalogArayuzu" type="CanvasLayer" parent="." unique_id=1408707442]
+script = ExtResource("8")
+
+[node name="DiyalogPaneli" type="Panel" parent="DiyalogArayuzu" unique_id=256898913]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_horizontal = 8
+size_flags_vertical = 8
+
+[node name="DiyalogYazisi" type="Label" parent="DiyalogArayuzu/DiyalogPaneli" unique_id=394180757]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -0.5
+offset_top = -23.0
+offset_right = 0.5
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 32
+
+[node name="DiyalogSesOynatici" type="AudioStreamPlayer" parent="." unique_id=1924099215]

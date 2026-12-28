@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://ccvny2gqtu1wd"]
+
+[ext_resource type="Script" uid="uid://bf2pc56kdpiqa" path="res://can_paketi.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://d2qr847h5noj1" path="res://Modeller/can/health_pack.glb" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_audsv"]
+size = Vector3(1.0371208, 1, 1.0945454)
+
+[node name="CanPaketi" type="Area3D" unique_id=1242633574]
+script = ExtResource("1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1598562866]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00082206726, -0.008684754, -0.015797615)
+shape = SubResource("BoxShape3D_audsv")
+
+[node name="Sketchfab_Scene" parent="." unique_id=1023696156 instance=ExtResource("2")]

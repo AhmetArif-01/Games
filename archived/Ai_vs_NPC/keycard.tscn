@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://ju8atwjhwu8"]
+
+[ext_resource type="Script" uid="uid://cqcae3ofjd83c" path="res://keycard.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://c4c1mof7spjjh" path="res://Modeller/eşya/key_card.glb" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hj5ur"]
+size = Vector3(1, 1.3210449, 1)
+
+[node name="Keycard" type="Area3D" unique_id=929847482]
+script = ExtResource("1")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1828925973]
+
+[node name="Sketchfab_Scene" parent="MeshInstance3D" unique_id=982846952 instance=ExtResource("2")]
+transform = Transform3D(0.001, 0, 0, 0, 0.001, 0, 0, 0, 0.001, 0, 0.39335895, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1543394015]
+transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 0, 0.43204504, 0)
+shape = SubResource("BoxShape3D_hj5ur")

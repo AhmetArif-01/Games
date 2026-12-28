@@ -1,0 +1,44 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://cijw4d0a65abv"
+path.s3tc="res://.godot/imported/old_and_dusty_multi-crate_storage_1.png-bcce1c87559bc65980b76156e8e7a5b6.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "2a25c1ecd732ef1ebaa45eda310407c0"
+}
+
+[deps]
+
+source_file="res://Modeller/depo/old_and_dusty_multi-crate_storage_1.png"
+dest_files=["res://.godot/imported/old_and_dusty_multi-crate_storage_1.png-bcce1c87559bc65980b76156e8e7a5b6.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=1.0
+compress/uastc_level=2
+compress/rdo_quality_loss=0
+compress/hdr_compression=0
+compress/normal_map=0
+compress/channel_pack=1
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=1
+roughness/src_normal=""
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
+process/fix_alpha_border=false
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0

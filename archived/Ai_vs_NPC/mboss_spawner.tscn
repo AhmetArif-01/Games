@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://vb6sofex8ibm"]
+
+[ext_resource type="Script" uid="uid://c6p6uyxkwbe7d" path="res://mboss_spawner.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://4ggmuhd0vlmc" path="res://mboss.tscn" id="2"]
+
+[node name="MBOSSSpawner" type="Marker3D" unique_id=1207235232]
+script = ExtResource("1")
+boss_sahnesi = ExtResource("2")

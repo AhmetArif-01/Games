@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bsmjnw1ct0c5d"]
+
+[ext_resource type="Script" uid="uid://bfx1ku2b4hi4v" path="res://normal_spawn.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://bhjb8cxhpqk2b" path="res://dusman.tscn" id="2"]
+
+[node name="NormalSpawn" type="Marker3D" unique_id=2099267640]
+script = ExtResource("1")
+normal_dusman_sahnesi = ExtResource("2")

@@ -1,0 +1,33 @@
+GDRE Tools v2.8.0-beta.2
+Windows 10.0.26300, NVIDIA GeForce RTX 4050 Laptop GPU, vulkan
+Opening file: C:/Users/ahmet/Desktop/Ai vs NPC/Ai vs NPC/AI vs NPC.pck
+Loaded 778 imported files
+Detected Engine Version: 4.6.2
+Detected Bytecode Revision: 4.5.0-stable (ebc36a7)
+Verified 1563 files, no errors detected!
+Extracted 1563 files, no errors detected!
+Saved project config.
+
+
+********************************EXPORT REPORT********************************
+
+Totals:                                 
+Decompiled scripts:                     60
+Scripts not decompiled:                 0
+Imported resources for export session:  778
+Successfully converted:                 778
+Lossy:                                  426
+Rewrote metadata:                       495
+Non-importable conversions:             0
+Not converted:                          0
+Failed conversions:                     0
+-------------
+
+
+
+------------------------------------------------------------------------------------
+
+Use Godot editor version 4.6.2 to edit the project.
+
+*******************************************************************************
+

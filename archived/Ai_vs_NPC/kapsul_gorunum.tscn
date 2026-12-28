@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://b41aly8rnt7q1"]
+
+[ext_resource type="PackedScene" uid="uid://cpwcmkd0giksd" path="res://Modeller/scfi_capsule/sci-fi_capsule.glb" id="1"]
+
+[node name="Sketchfab_Scene" unique_id=1160326546 instance=ExtResource("1")]
+
+[node name="Skeleton3D" parent="Sketchfab_model/5d84de3b1e2344979827648a3541ba5c_fbx/Object_2/RootNode/Object_4" parent_id_path=PackedInt32Array(1594714937) index="0" unique_id=728921397]
+bones/2/rotation = Quaternion(1, 7.592885e-22, 0, 0)
+bones/3/rotation = Quaternion(-0.9063076, 3.875461e-15, -5.873267e-16, 0.42261875)
+
+[node name="Object_7" parent="Sketchfab_model/5d84de3b1e2344979827648a3541ba5c_fbx/Object_2/RootNode/Object_4/Skeleton3D" index="0" unique_id=1040283757]
+blend_shapes/morph_1 = 1.0
+
+[node name="0" parent="Sketchfab_model/5d84de3b1e2344979827648a3541ba5c_fbx/Object_2/RootNode/Object_4/Capsula" parent_id_path=PackedInt32Array(562881841) index="0" unique_id=1296286417]
+blend_shapes/morph_1 = 1.0
+
+[node name="Vidrio" parent="Sketchfab_model/5d84de3b1e2344979827648a3541ba5c_fbx/Object_2/RootNode/Object_4" parent_id_path=PackedInt32Array(1594714937) index="7" unique_id=1892027349]
+transform = Transform3D(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 117.3757, -24.485716)
+
+[node name="2" parent="Sketchfab_model/5d84de3b1e2344979827648a3541ba5c_fbx/Object_2/RootNode/Object_4/Vidrio" index="0" unique_id=1938248935]
+blend_shapes/morph_1 = 1.0
+
+[node name="Object022" parent="Sketchfab_model/5d84de3b1e2344979827648a3541ba5c_fbx/Object_2/RootNode/Object_4" parent_id_path=PackedInt32Array(1594714937) index="8" unique_id=547637214]
+transform = Transform3D(0, 0, 0, 0, 0, 1, 0, 0, -4.371139e-08, 0, 0, 0)

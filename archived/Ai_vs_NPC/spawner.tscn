@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://gnhkfqeiorux"]
+
+[ext_resource type="Script" uid="uid://duqsqvfjyx2if" path="res://spawner.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://bhjb8cxhpqk2b" path="res://dusman.tscn" id="2"]
+
+[node name="Spawner" type="Node3D" unique_id=853396145]
+script = ExtResource("1")
+dusman_sahnesi = ExtResource("2")

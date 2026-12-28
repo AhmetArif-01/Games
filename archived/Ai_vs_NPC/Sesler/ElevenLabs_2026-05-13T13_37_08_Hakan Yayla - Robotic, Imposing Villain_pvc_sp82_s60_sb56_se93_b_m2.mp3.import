@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://2hpcvhcbbfab"
+path="res://.godot/imported/ElevenLabs_2026-05-13T13_37_08_Hakan Yayla - Robotic, Imposing Villain_pvc_sp82_s60_sb56_se93_b_m2.mp3-fd02438f3cbd184c75e0d0c66909fdb6.mp3str"
+
+[deps]
+
+source_file="res://Sesler/ElevenLabs_2026-05-13T13_37_08_Hakan Yayla - Robotic, Imposing Villain_pvc_sp82_s60_sb56_se93_b_m2.mp3"
+dest_files=["res://.godot/imported/ElevenLabs_2026-05-13T13_37_08_Hakan Yayla - Robotic, Imposing Villain_pvc_sp82_s60_sb56_se93_b_m2.mp3-fd02438f3cbd184c75e0d0c66909fdb6.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

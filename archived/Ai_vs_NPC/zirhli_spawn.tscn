@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://b6lxs5oath72o"]
+
+[ext_resource type="Script" uid="uid://b1ppcddgogxdj" path="res://zirhli_spawn.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://d2s3m8eey6umi" path="res://dusman_zırh.tscn" id="2"]
+
+[node name="ZirhliSpawn" type="Marker3D" unique_id=1438462662]
+script = ExtResource("1")
+zirhli_sahnesi = ExtResource("2")

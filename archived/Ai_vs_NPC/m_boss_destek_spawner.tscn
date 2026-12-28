@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dxbx6vxwu5sal"]
+
+[ext_resource type="Script" uid="uid://b8sefmqa11ye8" path="res://m_boss_destek_spawner.gd" id="1"]
+
+[node name="MBossDestekSpawner" type="Marker3D" unique_id=913049526 groups=["MBossDestekGrubu"]]
+script = ExtResource("1")
